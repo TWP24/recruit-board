@@ -1,5 +1,5 @@
-/* Recruiting board service worker - build 202612061543 */
-const CACHE = 'recruit-202612061543';
+/* Recruiting board service worker - build 202612070748 */
+const CACHE = 'recruit-202612070748';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
                 './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
